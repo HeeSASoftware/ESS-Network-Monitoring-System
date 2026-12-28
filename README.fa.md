@@ -280,8 +280,8 @@ HeeSA Everwatch Signal System/
 
 | | |
 |---|---|
-| 💬 کانال تلگرام | [@HeeSA_Software](https://t.me/HeeSA_Software) |
-| 🐙 گیت‌هاب | [@HeeSASoftware](https://github.com/HeeSASoftware) |
+| 💬 کانال تلگرام | [@HeesaSoftware](https://t.me/HeesaSoftware) |
+| 🐙 گیت‌هاب | [@HeesaSoftware](https://github.com/HeesaSoftware) |
 
 </div>
 
