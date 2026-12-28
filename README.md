@@ -291,8 +291,8 @@ ESS stores its application files and supporting data in the following locations:
 
 | | |
 |---|---|
-| 💬 Telegram channel | [@HeeSA_Software](https://t.me/HeeSA_Software) |
-| 🐙 GitHub | [@HeeSASoftware](https://github.com/HeeSASoftware) |
+| 💬 Telegram channel | [@HeeSA_Software](https://t.me/HeesaSoftware) |
+| 🐙 GitHub | [@HeeSASoftware](https://github.com/HeesaSoftware) |
 
 ---
 
